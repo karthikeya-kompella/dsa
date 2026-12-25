@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0061-rotate-list](https://github.com/karthikeya5258044/dsa/tree/master/0061-rotate-list) |
+| [0142-linked-list-cycle-ii](https://github.com/karthikeya5258044/dsa/tree/master/0142-linked-list-cycle-ii) |
 | [0237-delete-node-in-a-linked-list](https://github.com/karthikeya5258044/dsa/tree/master/0237-delete-node-in-a-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/karthikeya5258044/dsa/tree/master/0876-middle-of-the-linked-list) |
 ## Two Pointers
@@ -12,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0061-rotate-list](https://github.com/karthikeya5258044/dsa/tree/master/0061-rotate-list) |
 | [0125-valid-palindrome](https://github.com/karthikeya5258044/dsa/tree/master/0125-valid-palindrome) |
+| [0142-linked-list-cycle-ii](https://github.com/karthikeya5258044/dsa/tree/master/0142-linked-list-cycle-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/karthikeya5258044/dsa/tree/master/0876-middle-of-the-linked-list) |
 ## Math
 |  |
@@ -39,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0142-linked-list-cycle-ii](https://github.com/karthikeya5258044/dsa/tree/master/0142-linked-list-cycle-ii) |
 | [0217-contains-duplicate](https://github.com/karthikeya5258044/dsa/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/karthikeya5258044/dsa/tree/master/0347-top-k-frequent-elements) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/karthikeya5258044/dsa/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -149,4 +152,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/karthikeya5258044/dsa/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0142-linked-list-cycle-ii](https://github.com/karthikeya5258044/dsa/tree/master/0142-linked-list-cycle-ii) |
 <!---LeetCode Topics End-->
