@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0061-rotate-list](https://github.com/karthikeya5258044/dsa/tree/master/0061-rotate-list) |
 | [0142-linked-list-cycle-ii](https://github.com/karthikeya5258044/dsa/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/karthikeya5258044/dsa/tree/master/0148-sort-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/karthikeya5258044/dsa/tree/master/0237-delete-node-in-a-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/karthikeya5258044/dsa/tree/master/0876-middle-of-the-linked-list) |
 ## Two Pointers
@@ -14,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0061-rotate-list](https://github.com/karthikeya5258044/dsa/tree/master/0061-rotate-list) |
 | [0125-valid-palindrome](https://github.com/karthikeya5258044/dsa/tree/master/0125-valid-palindrome) |
 | [0142-linked-list-cycle-ii](https://github.com/karthikeya5258044/dsa/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/karthikeya5258044/dsa/tree/master/0148-sort-list) |
 | [0876-middle-of-the-linked-list](https://github.com/karthikeya5258044/dsa/tree/master/0876-middle-of-the-linked-list) |
 ## Math
 |  |
@@ -48,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/karthikeya5258044/dsa/tree/master/0148-sort-list) |
 | [0217-contains-duplicate](https://github.com/karthikeya5258044/dsa/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/karthikeya5258044/dsa/tree/master/0347-top-k-frequent-elements) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/karthikeya5258044/dsa/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
@@ -55,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/karthikeya5258044/dsa/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0148-sort-list](https://github.com/karthikeya5258044/dsa/tree/master/0148-sort-list) |
 | [0347-top-k-frequent-elements](https://github.com/karthikeya5258044/dsa/tree/master/0347-top-k-frequent-elements) |
 ## Heap (Priority Queue)
 |  |
@@ -156,4 +160,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/karthikeya5258044/dsa/tree/master/0142-linked-list-cycle-ii) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/karthikeya5258044/dsa/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
