@@ -175,4 +175,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0997-find-the-town-judge](https://github.com/karthikeya5258044/dsa/tree/master/0997-find-the-town-judge) |
+## Stack
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/karthikeya5258044/dsa/tree/master/0901-online-stock-span) |
+## Design
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/karthikeya5258044/dsa/tree/master/0901-online-stock-span) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/karthikeya5258044/dsa/tree/master/0901-online-stock-span) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/karthikeya5258044/dsa/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
