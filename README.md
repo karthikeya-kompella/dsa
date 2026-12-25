@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/karthikeya5258044/dsa/tree/master/0096-unique-binary-search-trees) |
+| [0738-monotone-increasing-digits](https://github.com/karthikeya5258044/dsa/tree/master/0738-monotone-increasing-digits) |
 | [0836-rectangle-overlap](https://github.com/karthikeya5258044/dsa/tree/master/0836-rectangle-overlap) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/karthikeya5258044/dsa/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/karthikeya5258044/dsa/tree/master/3658-gcd-of-odd-and-even-sums) |
@@ -191,4 +192,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/karthikeya5258044/dsa/tree/master/0901-online-stock-span) |
+## Greedy
+|  |
+| ------- |
+| [0738-monotone-increasing-digits](https://github.com/karthikeya5258044/dsa/tree/master/0738-monotone-increasing-digits) |
 <!---LeetCode Topics End-->
